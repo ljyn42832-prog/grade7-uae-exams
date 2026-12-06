@@ -1,56 +1,165 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>اختبارات هيكل الصف السابع الإمارات | إعداد وتصميم لجين</title>
-<meta name="author" content="لجين">
-<style>
-body{margin:0;font-family:Tahoma,sans-serif;background:radial-gradient(circle at top,#2b216b,#0b0f2b);color:#fff;text-align:center;padding:16px;min-height:100vh}
-.box{max-width:580px;margin:auto;background:#161d47;border:4px solid #a29bfe;border-radius:30px;padding:22px;box-shadow:0 10px 0 #4834d4}
-.tag{display:inline-block;background:#2c2566;border:2px solid #a29bfe;padding:5px 14px;border-radius:99px;font-size:13px;color:#ffeaa7;font-weight:bold;margin-bottom:14px}
-.amy{background:#0f1538;border:3px solid #6c5ce7;border-radius:24px;padding:14px;margin-bottom:18px;display:flex;align-items:center;gap:14px;text-align:right;box-shadow:0 5px 0 #341f97}
-.star{width:70px;height:70px;flex-shrink:0;animation:b 2s infinite}
-@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-input,select{padding:12px;border-radius:18px;border:3px solid #a29bfe;background:#0b0f2b;color:#fff;font-size:16px;text-align:center;width:85%;margin:6px 0}
-button{background:#6c5ce7;color:#fff;border:3px solid #a29bfe;padding:11px 18px;border-radius:18px;font-size:15px;cursor:pointer;margin:5px;font-weight:bold;box-shadow:0 4px 0 #341f97}
-.opt{display:block;width:100%;text-align:right;background:#10173d;border:3px solid #5f27cd;margin:8px 0}
-.hide{display:none}
-.ring{width:100px;height:100px;border-radius:50%;background:#0f1538;border:5px solid #ffd43b;margin:14px auto;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:bold;color:#ffd43b}
-</style>
-</head>
-<body>
-<div class="box">
-<div class="tag">✨ إعداد وتصميم: لجين • منهج دولة الإمارات</div>
-<div class="amy"><div class="star" id="face"></div><div><b style="color:#ffd43b">⭐ النجمة إيمي:</b><div id="msg">أهلاً يا بطل! أدخل اسمك واختر الفصل لنبدأ رحلة الفضاء!</div></div></div>
-<div id="s1"><h2>🚀 اختبارات هيكل الصف السابع</h2><input id="un" placeholder="اكتب اسمك هنا..."><br><select id="ut"><option value="">-- اختر الفصل --</option><option value="1">🌙 الفصل الدراسي الأول</option><option value="2">🪐 الفصل الدراسي الثاني</option><option value="3">☄️ الفصل الدراسي الثالث</option></select><br><button onclick="goSub()">هيا نبدأ! ⭐</button></div>
-<div id="s3" class="hide"><h3 id="tt" style="color:#ffeaa7"></h3><button onclick="w30('العلوم')">🔬 العلوم</button><button onclick="w30('الرياضيات')">📐 الرياضيات</button><button onclick="w30('العربية')">📖 العربية</button><button onclick="w30('الإنجليزية')">🌍 الإنجليزية</button><button onclick="w30('الإسلامية')">🕌 الإسلامية</button><br><button onclick="sh('s1')" style="background:#2c2566;font-size:12px">رجوع</button></div>
-<div id="s4" class="hide"><h3>🛸 جارٍ تحضير 25 سؤالاً من الهيكل...</h3><div class="ring" id="sec">30</div></div>
-<div id="s5" class="hide"><div id="qn" class="tag"></div><h3 id="qt"></h3><div id="op"></div><p id="ht" style="color:#ffd43b;font-weight:bold"></p><button onclick="hlp()">💡 مساعدة</button><button onclick="cry()" style="background:#341f97">خروج</button></div>
-<div id="s6" class="hide"><h2>🏆 نتيجتك النهائية</h2><div class="ring" id="rs"></div><button onclick="w30(sb)">إعادة بأسئلة مختلفة 🔄</button><button onclick="sh('s3')" style="background:#2c2566">مادة أخرى 📚</button></div>
-</div>
-<script>
-const hs='<svg viewBox="0 0 100 100"><polygon points="50,5 63,35 95,38 71,60 78,92 50,75 22,92 29,60 5,38 37,35" fill="#ffd43b" stroke="#f08c00" stroke-width="4"/><circle cx="39" cy="48" r="5" fill="#161d47"/><circle cx="61" cy="48" r="5" fill="#161d47"/><path d="M42 58 Q50 67 58 58" stroke="#161d47" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>';
-const cs='<svg viewBox="0 0 100 100"><polygon points="50,5 63,35 95,38 71,60 78,92 50,75 22,92 29,60 5,38 37,35" fill="#ffd43b" stroke="#f08c00" stroke-width="4"/><circle cx="39" cy="51" r="4.5" fill="#161d47"/><circle cx="61" cy="51" r="4.5" fill="#161d47"/><path d="M37 56 Q32 70 37 77 Q42 70 37 56 M63 56 Q68 70 63 77 Q58 70 63 56" fill="#4dabf7"/><path d="M42 66 Q50 57 58 66" stroke="#161d47" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>';
+اختبارات هيكل الصف السابع الإمارات | إعداد وتصميم لجين
+body{margin:0;font-family:Tahoma,sans-serif;background:radial-gradient(circle at top,#2b216b,#0b0f2b);color:#fff;text-align:center;padding:15px;min-height:100vh}.box{max-width:560px;margin:auto;background:#161d47;border:4px solid #a29bfe;border-radius:30px;padding:20px;box-shadow:0 9px 0 #4834d4}.tag{display:inline-block;background:#2c2566;border:2px solid #a29bfe;padding:5px 14px;border-radius:99px;font-size:13px;color:#ffeaa7;font-weight:bold;margin-bottom:12px}.amy{background:#0f1538;border:3px solid #6c5ce7;border-radius:24px;padding:12px;margin-bottom:16px;display:flex;align-items:center;gap:12px;text-align:right;box-shadow:0 5px 0 #341f97}.star{width:76px;height:76px;flex-shrink:0;animation:b 2.2s infinite ease-in-out}@keyframes b{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-5px) scale(1.04)}}input,select{padding:12px;border-radius:18px;border:3px solid #a29bfe;background:#0b0f2b;color:#fff;font-size:16px;text-align:center;width:85%;margin:6px 0}button{background:#6c5ce7;color:#fff;border:3px solid #a29bfe;padding:11px 16px;border-radius:18px;font-size:15px;cursor:pointer;margin:5px;font-weight:bold;box-shadow:0 4px 0 #341f97}.opt{display:block;width:100%;text-align:right;background:#10173d;border:3px solid #5f27cd;margin:8px 0}.hide{display:none}.ring{width:96px;height:96px;border-radius:50%;background:#0f1538;border:5px solid #ffd43b;margin:14px auto;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:bold;color:#ffd43b}.cert{background:linear-gradient(135deg,#1d164e,#0e1333);border:4px solid #ffd43b;border-radius:24px;padding:18px;margin:12px 0}.card{background:#0e1436;border:2px solid #6c5ce7;border-radius:16px;padding:12px;margin:8px 0;text-align:right}
+
+
+
+✨ إعداد وتصميم: لجين • منهج دولة الإمارات
+⭐ النجمة إيمي:أهلاً يا بطل! أدخل اسمك واختر الفصل لنبدأ رحلة الفضاء!
+🚀 اختبارات هيكل الصف السابع
+-- اختر الفصل --🌙 الفصل الدراسي الأول🪐 الفصل الدراسي الثاني☄️ الفصل الدراسي الثالث
+هيا نبدأ! ⭐
+🔬 العلوم📐 الرياضيات📖 العربية🌍 الإنجليزية🕌 الإسلامية
+🏅 لوحة المتميزين (فوق 95%)
+تغيير الاسم أو الفصل
+🛸 جارٍ تحضير 25 سؤالاً من الكتاب والهيكل...15
+💡 مساعدةخروج
+
+🏆⭐🏆شهادة تفوق وإنجازمن النجمة إيمي ⭐إعداد وتصميم: لجين • منهج دولة الإمارات
+لم تحصل على الشهادة بعد! 😢نسبتك أقل من 60%، أعد الاختبار الآن عشان تحصل على الشهادة ⭐
+حفظ الشهادة كصورة 📥
+مراجعة الأخطاء 🔍
+
+إعادة بأسئلة مختلفة 🔄مادة أخرى 📚
+
+🔍 مراجعة إجاباتك الخاطئةالعودة للنتيجة ⬅️
+🏅 لوحة المتميزين (فوق 95%)العلومالرياضياتالعربيةالإنجليزيةالإسلاميةالعودة للمواد ⬅️
+
+
+
+const hs='';
+const cs='';
 document.getElementById("face").innerHTML=hs;
-let nm="",tr="",sb="",ix=0,sc=0,qs=[],tm;
+let nm="",tr="",sb="",ix=0,sc=0,qs=[],tm,lastP=0,wrongs=[];
 const tNames={"1":"الفصل الأول","2":"الفصل الثاني","3":"الفصل الثالث"};
+const defHonor={"العلوم":[{n:"لجين",p:100},{n:"سارة المنصوري",p:96}],"الرياضيات":[{n:"لجين",p:100},{n:"حمدان الشامسي",p:96}],"العربية":[{n:"لجين",p:100},{n:"مريم الكعبي",p:96}],"الإنجليزية":[{n:"لجين",p:100},{n:"زايد المهيري",p:96}],"الإسلامية":[{n:"لجين",p:100},{n:"فاطمة الزعابي",p:100}]};
+let honor=JSON.parse(localStorage.getItem("g7_honor_v2")||"null")||defHonor;
 const db={
-"العلوم":{"1":[{q:"قاعدة تصف نمطاً يتكرر في الطبيعة دون تفسير سببه:",o:["القانون العلمي","النظرية","الفرضية"],a:0,h:"القانون يصف ماذا يحدث والنظرية تفسر السبب."},{q:"الجسيمات الموجبة داخل نواة الذرة هي:",o:["البروتونات","الإلكترونات","النيوترونات"],a:0,h:"توجد في مركز الذرة."},{q:"تحول المادة الصلبة مباشرة إلى غاز يُسمى:",o:["التسامي","الانصهار","التكاثف"],a:0,h:"مثل الجليد الجاف."},{q:"ذرة عددها الذري 11 والكتلي 23، عدد النيوترونات:",o:["12","11","23"],a:0,h:"اطرح 23 ناقص 11."},{q:"الصفوف الأفقية في الجدول الدوري تُسمى:",o:["دورات","مجموعات","نظائر"],a:0,h:"الأعمدة مجموعات والصفوف دورات."},{q:"ممانعة الجسم لتغيير حالته الحركية تُسمى:",o:["القصور الذاتي","التسارع","الوزن"],a:0,h:"يرتبط بقانون نيوتن الأول."}],"2":[{q:"العضية المسؤولة عن إنتاج الطاقة في الخلية هي:",o:["الميتوكوندريا","الرايبوسومات","الجدار الخلوي"],a:0,h:"محطة توليد الطاقة."},{q:"انتقال الماء عبر الغشاء البلازمي من التركيز الأعلى للأقل:",o:["الأسموزية","البناء الضوئي","التنفس الخلوي"],a:0,h:"انتشار خاص بالماء."},{q:"يوجد في الخلية النباتية ولا يوجد في الحيوانية:",o:["البلاستيدات الخضراء","النواة","الغشاء البلازمي"],a:0,h:"مسؤولة عن البناء الضوئي."},{q:"نواتج عملية البناء الضوئي هي:",o:["الجلوكوز والأكسجين","ثاني أكسيد الكربون","النيتروجين"],a:0,h:"الغذاء والأكسجين."}],"3":[{q:"الكائنات التي تصنع غذاءها بنفسها من طاقة الشمس:",o:["المنتجات","المستهلكات","المحللات"],a:0,h:"مثل النباتات الخضراء."},{q:"علاقة يستفيد فيها الكائنان الحيان معاً تُسمى:",o:["تقايض","تطفل","افتراس"],a:0,h:"مثل النحلة والزهرة."},{q:"صخور تتكون من تبريد وتصلب الصهارة:",o:["الصخور النارية","الصخور الرسوبية","الصخور المتحولة"],a:0,h:"مثل الجرانيت والبازلت."},{q:"الطبقة الخارجية الصلبة من كوكب الأرض:",o:["القشرة الأرضية","الستار","اللب الداخلي"],a:0,h:"نعيش عليها."}]} ,
-"الرياضيات":{"1":[{q:"ناتج (-8) + 13 يساوي:",o:["5","-5","21"],a:0,h:"اطرح وخذ إشارة الأكبر."},{q:"50% من العدد 90 يساوي:",o:["45","90","30"],a:0,h:"تعني نصف العدد."},{q:"ناتج (-5) × (-3) يساوي:",o:["15","-15","-8"],a:0,h:"سالب ضرب سالب موجب."},{q:"معدل الوحدة لـ 24 درهماً مقابل 6 أقلام:",o:["4 دراهم","6 دراهم","18 درهماً"],a:0,h:"اقسم 24 على 6."}],"2":[{q:"حل المعادلة 2x + 4 = 12 هو:",o:["x = 4","x = 8","x = 6"],a:0,h:"اطرح 4 ثم اقسم على 2."},{q:"تبسيط التعبير 4a + 2a - a هو:",o:["5a","6a","7a"],a:0,h:"اجمع المعاملات."},{q:"مفكوك 4(x + 3) بالتوزيع:",o:["4x + 12","4x + 3","x + 12"],a:0,h:"اضرب 4 في x و3."},{q:"حل المتباينة x - 4 > 6 هو:",o:["x > 10","x > 2","x < 10"],a:0,h:"أضف 4 للطرفين."}],"3":[{q:"مجموع الزاويتين المتتامتين:",o:["90°","180°","360°"],a:0,h:"زاوية قائمة."},{q:"مجموع الزاويتين المتكاملتين:",o:["180°","90°","270°"],a:0,h:"زاوية مستقيمة."},{q:"مساحة مثلث قاعدته 8cm وارتفاعه 5cm:",o:["20 cm²","40 cm²","13 cm²"],a:0,h:"نصف القاعدة في الارتفاع."},{q:"الوسيط للأعداد (12، 5، 9، 20، 7) هو:",o:["9","12","7"],a:0,h:"رتب الأعداد واختر الأوسط."}]} ,
-"العربية":{"1":[{q:"الفاعل في الجملة الفعلية يكون دائماً:",o:["مرفوعاً","منصوباً","مجروراً"],a:0,h:"من المرفوعات."},{q:"نوع الخبر في (الطالبُ يذاكرُ دروسَه):",o:["جملة فعلية","مفرد","شبه جملة"],a:0,h:"بدأ بفعل مضارع."},{q:"ضد كلمة التواضع:",o:["التكبر","الحياء","الإيثار"],a:0,h:"عكس التواضع."},{q:"الفعل الصحيح السالم مما يلي:",o:["كَتَبَ","قَالَ","سَأَلَ"],a:0,h:"خلا من العلة والهمزة."}],"2":[{q:"علامة رفع جمع المذكر السالم:",o:["الواو","الضمة","الياء"],a:0,h:"مثل المعلمون."},{q:"الحرف الناسخ الذي يفيد الترجي:",o:["لعلَّ","ليتَ","كأنَّ"],a:0,h:"لأمر يُرجى حصوله."},{q:"الأفعال الناسخة (كان وأخواتها):",o:["ترفع المبتدأ وتنصب الخبر","تنصب المبتدأ","ترفعهما"],a:0,h:"كان الجو جميلاً."},{q:"علامة نصب جمع المؤنث السالم:",o:["الكسرة","الفتحة","الياء"],a:0,h:"نيابة عن الفتحة."}],"3":[{q:"أسلوب (ما أجمل السماء!) هو أسلوب:",o:["تعجب","استفهام","نداء"],a:0,h:"ينتهي بعلامة تعجب."},{q:"الحال في (عاد الجنودُ منتصرين):",o:["منتصرين","الجنودُ","عاد"],a:0,h:"يبين هيئة صاحبه."},{q:"أداة جزم تفيد النهي في (لا تُهملْ واجبك):",o:["لا الناهية","لم","لما"],a:0,h:"تطلب الكف عن الفعل."},{q:"تُكتب الألف قائمة في (دعا) لأن أصلها:",o:["واو","ياء","همزة"],a:0,h:"المضارع يدعو."}]} ,
-"الإنجليزية":{"1":[{q:"He ______ to school every day.",o:["goes","go","going"],a:0,h:"المفرد يأخذ es."},{q:"We ______ to Dubai yesterday.",o:["went","go","going"],a:0,h:"تدل على الماضي."},{q:"How ______ water do you drink?",o:["much","many","few"],a:0,h:"غير معدود."},{q:"Opposite of ancient is:",o:["modern","old","historic"],a:0,h:"تعني قديم جداً."}],"2":[{q:"Dubai is ______ than many cities.",o:["bigger","big","biggest"],a:0,h:"مقارنة مع than."},{q:"Students ______ wear school uniform.",o:["must","mustn't","can't"],a:0,h:"إلزام."},{q:"They were playing ______ it rained.",o:["when","while","who"],a:0,h:"تسبق الحدث القصير."},{q:"The scientist ______ discovered it.",o:["who","which","where"],a:0,h:"للعاقل."}],"3":[{q:"If you study hard, you ______ pass.",o:["will","would","did"],a:0,h:"الحالة الشرطية الأولى."},{q:"We lived here ______ 2018.",o:["since","for","ago"],a:0,h:"مع بداية الزمن."},{q:"Solar energy is ______ by panels.",o:["produced","produce","producing"],a:0,h:"مبني للمجهول."},{q:"She has ______ finished her work.",o:["already","yet","ago"],a:0,h:"في الجملة المثبتة."}]} ,
-"الإسلامية":{"1":[{q:"أول ما يُحاسب عليه العبد يوم القيامة:",o:["الصلاة","الصيام","الزكاة"],a:0,h:"عماد الدين."},{q:"حكم النون الساكنة عند الباء:",o:["الإقلاب","الإظهار","الإدغام"],a:0,h:"تُقلب ميماً."},{q:"الإيمان باليوم الآخر هو الركن:",o:["الخامس","الثاني","الثالث"],a:0,h:"بعد الرسل."},{q:"السورة التي تُسمى قلب القرآن:",o:["يس","الفاتحة","الناس"],a:0,h:"تبدأ بحرفين مقطعين."}],"2":[{q:"الصحابي الملقب بذي النورين:",o:["عثمان بن عفان","أبو بكر الصديق","عمر بن الخطاب"],a:0,h:"تزوج ابنتي النبي."},{q:"صلة الرحم تعني:",o:["الإحسان للأقارب وزيارتهم","مقاطعتهم","ترك السلام"],a:0,h:"تقوي الروابط."},{q:"غزوة انتصر فيها المسلمون في السنة 2 هـ:",o:["بدر الكبرى","أحد","الخندق"],a:0,h:"أول معركة فاصلة."},{q:"صلاة تُؤدى عند كسوف الشمس:",o:["صلاة الكسوف","صلاة الضحى","الاستخارة"],a:0,h:"بأربع ركوعات."}],"3":[{q:"زكاة الفطر تُخرج:",o:["قبل صلاة العيد","بعد العيد بشهر","في محرم"],a:0,h:"في نهاية رمضان."},{q:"أول سفير في الإسلام للمدينة المنورة:",o:["مصعب بن عمير","بلال بن رباح","زيد بن حارثة"],a:0,h:"علّم أهل المدينة."},{q:"أشار بحفر الخندق في غزوة الأحزاب:",o:["سلمان الفارسي","خالد بن الوليد","أبو هريرة"],a:0,h:"خبرته في بلاد فارس."},{q:"من آداب التطوع في الإمارات:",o:["إخلاص النية ونفع الناس","التفاخر","طلب المال"],a:0,h:"سلوك حضاري."}]}
+"الإسلامية":{
+"1":[
+{q:"السورة القرآنية المقررة في الوحدة الأولى من كتاب الصف السابع (الفصل الأول) هي سورة:",o:["سورة ق","سورة الملك","سورة الكهف"],a:0,h:"تبدأ بحرف مقطع واحد وتتحدث عن البعث والنشور."},
+{q:"ما المقصود بقوله تعالى في سورة ق: (فَمَا لَهَا مِن فُرُوجٍ)؟",o:["ليس في السماء شقوق ولا عيوب","ليس في الأرض أنهار","ليس في الجبال صخور"],a:0,h:"من مفردات سورة ق في الدرس الأول."},
+{q:"ما معنى كلمة (رَجْعٌ بَعِيدٌ) في سورة ق؟",o:["عودة مستبعدة للحياة بعد الموت","سفر طويل في الصحراء","صوت مرتفع"],a:0,h:"قالها المنكرون للبعث في سورة ق."},
+{q:"الحديث الشريف المقرر في الفصل الأول (سبعة يظلهم الله في ظله) يبين فضل:",o:["الإخلاص والعدل والعبادة","التجارة والسفر","جمع المال"],a:0,h:"حديث المستظلون بظل الرحمن."},
+{q:"من السبعة الذين يظلهم الله في ظله يوم لا ظل إلا ظله كما ورد في الحديث:",o:["شاب نشأ في عبادة الله","رجل كثير الكلام","تاجر يرفع الأسعار"],a:0,h:"تذكر الأصناف السبعة في حديث الفصل الأول."},
+{q:"في درس (أحكام المد الطبيعي)، مقدار مد حروف المد (ا، و، ي) هو:",o:["حركتان","ست حركات","أربع حركات"],a:0,h:"المد الأصلي (الطبيعي) يُمد بمقدار حركتين فقط."},
+{q:"في درس (صلاة الجماعة)، تفضل صلاة الجماعة صلاة الفذ بـ:",o:["سبع وعشرين درجة","عشر درجات","خمس درجات"],a:0,h:"ورد في الحديث النبوي في درس صلاة الجماعة."},
+{q:"في درس (التطوع عبادة وانتماء)، من آثار العمل التطوعي على الفرد والمجتمع:",o:["تعزيز التلاحم المجتمعي ونيل الأجر","ضياع الوقت","التفاخر بين الناس"],a:0,h:"من دروس الوحدة الثانية للفصل الأول."}
+],
+"2":[
+{q:"السورة القرآنية المقررة في الفصل الثاني للصف السابع هي سورة:",o:["سورة الرحمن","سورة الواقعة","سورة الحديد"],a:0,h:"تتكرر فيها آية (فبأي آلاء ربكما تكذبان)."},
+{q:"ما معنى قوله تعالى في سورة الرحمن: (وَالأَنَامَ)؟",o:["الخلق جميعاً","النجوم في السماء","الأشجار المثمرة"],a:0,h:"من مفردات سورة الرحمن في كتاب الفصل الثاني."},
+{q:"في حديث (من بشائر المصلين): (بشّر المشّائين في الظُّلَم إلى المساجد بـ...):",o:["النور التام يوم القيامة","المال الوفير","السفر الطويل"],a:0,h:"الحديث المقرر في الفصل الثاني."},
+{q:"في درس (الإمام أبو حنيفة النعمان)، اشتهر الإمام أبو حنيفة بعلم:",o:["الفقه والقياس","الطب والجراحة","الفلك والهندسة"],a:0,h:"أحد الأئمة الأربعة المقرر سيرته في الفصل الثاني."},
+{q:"في درس (صلاة المسافر والمريض)، القصر في الصلاة الرباعية للمسافر يعني صلاتها:",o:["ركعتين بدل أربع ركعات","ثلاث ركعات","خمس ركعات"],a:0,h:"رخصة شرعية للتيسير على المسافر."},
+{q:"حكم النون الساكنة إذا جاء بعدها أحد حروف (يرملون) في درس الفصل الثاني هو:",o:["الإدغام","الإظهار","الإقلاب"],a:0,h:"تُدمج النون الساكنة في الحرف الذي يليها."}
+],
+"3":[
+{q:"السورة القرآنية المقررة في الفصل الثالث للصف السابع هي سورة:",o:["سورة السجدة","سورة لقمان","سورة الأحزاب"],a:0,h:"تتحدث عن صفات المؤمنين الذين تتجافى جنوبهم عن المضاجع."},
+{q:"ما معنى قوله تعالى في سورة السجدة: (تَتَجَافَى جُنُوبُهُمْ عَنِ الْمَضَاجِعِ)؟",o:["ترتفع جنوبهم عن الفُرُش لقيام الليل","ينامون طوال النهار","يسافرون في الليل"],a:0,h:"من مفردات سورة السجدة في الفصل الثالث."},
+{q:"في حديث (العمل عبادة وحضارة): (ما أكل أحد طعاماً قط خيراً من أن يأكل من...):",o:["عمل يده","مال غيره","الصدقة"],a:0,h:"الحديث المقرر في الفصل الثالث عن قيمة العمل."},
+{q:"في درس (الإمام مالك بن أنس)، يُعرف كتابه الشهير في الحديث والفقه باسم:",o:["الموطأ","صحيح مسلم","سنن الترمذي"],a:0,h:"إمام دار الهجرة المقرر سيرته في الفصل الثالث."},
+{q:"مدة المسح على الخفين للمقيم في درس (المسح على الخفين والجبيرة) هي:",o:["يوم وليلة (24 ساعة)","ثلاثة أيام بلياليها","أسبوع كامل"],a:0,h:"وللمسافر ثلاثة أيام بلياليها."}
+]
+},
+"العلوم":{
+"1":[
+{q:"قاعدة تصف نمطاً يتكرر في الطبيعة دون أن تفسر سبب حدوثه (الوحدة 1):",o:["القانون العلمي","النظرية العلمية","الفرضية"],a:0,h:"القانون يصف الظاهرة والنظرية تفسرها."},
+{q:"الجسيمات موجبة الشحنة داخل نواة الذرة هي (وحدة الذرات والجدول الدوري):",o:["البروتونات","الإلكترونات","النيوترونات"],a:0,h:"توجد داخل النواة وشحنتها (+)."},
+{q:"تحول المادة الصلبة مباشرة إلى غاز دون المرور بالحالة السائلة:",o:["التسامي","الانصهار","التكاثف"],a:0,h:"من دروس حالات المادة وتغيراتها."},
+{q:"ذرة عددها الذري 11 وعددها الكتلي 23، كم عدد النيوترونات فيها؟",o:["12","11","23"],a:0,h:"عدد النيوترونات = العدد الكتلي - العدد الذري."},
+{q:"الصفوف الأفقية في الجدول الدوري تُسمى:",o:["دورات","مجموعات","نظائر"],a:0,h:"الأعمدة مجموعات والصفوف الأفقية دورات."},
+{q:"ممانعة الجسم لأي تغيير في حالته الحركية (قانون نيوتن الأول):",o:["القصور الذاتي","التسارع","الاحتكاك"],a:0,h:"يعتمد على كتلة الجسم."}
+],
+"2":[
+{q:"العضية المسؤولة عن إنتاج الطاقة في الخلية حقيقية النواة (وحدة الخلايا):",o:["الميتوكوندريا","الرايبوسومات","الجدار الخلوي"],a:0,h:"تُسمى محطة توليد الطاقة في الخلية."},
+{q:"انتقال جزيئات الماء عبر الغشاء البلازمي من التركيز الأعلى للأقل:",o:["الأسموزية","البناء الضوئي","التنفس الخلوي"],a:0,h:"انتشار خاص بالماء."},
+{q:"تركيب يوجد في الخلية النباتية ولا يوجد في الخلية الحيوانية:",o:["البلاستيدات الخضراء والجدار الخلوي","النواة","الغشاء البلازمي"],a:0,h:"يمنح النبات اللون الأخضر والدعامة."},
+{q:"نواتج عملية البناء الضوئي في النبات هي:",o:["الجلوكوز والأكسجين","ثاني أكسيد الكربون والماء","النيتروجين"],a:0,h:"يصنع النبات غذاءه ويطلق الأكسجين."},
+{q:"انقسام ينتج عنه خليتان متطابقتان وراثياً للخلية الأم:",o:["الانقسام المتساوي","الانقسام المنصف","الإخصاب"],a:0,h:"يحدث في الخلايا الجسمية للنمو."}
+],
+"3":[
+{q:"الكائنات التي تصنع غذاءها بنفسها باستخدام طاقة الشمس (وحدة الأنظمة البيئية):",o:["المنتجات","المستهلكات","المحللات"],a:0,h:"مثل النباتات والطحالب."},
+{q:"علاقة بين كائنين حيين يستفيد فيها كلاهما من الآخر:",o:["تقايض (تبادل منفعة)","تطفل","افتراس"],a:0,h:"مثل النحلة والزهرة."},
+{q:"صخور تتكون من تبريد وتصلب الصهارة (الماغما) في وحدة الصخور:",o:["الصخور النارية","الصخور الرسوبية","الصخور المتحولة"],a:0,h:"مثل الجرانيت والبازلت."},
+{q:"الطبقة الخارجية الصلبة من كوكب الأرض التي نعيش عليها:",o:["القشرة الأرضية","الستار","اللب الداخلي"],a:0,h:"أقل طبقات الأرض سُمكاً."},
+{q:"مقياس تحديد صلادة المعادن من 1 (التلك) إلى 10 (الألماس):",o:["مقياس موهس","مقياس ريختر","مقياس سيلسيوس"],a:0,h:"مقرر في درس المعادن والصخور."}
+]
+},
+"الرياضيات":{
+"1":[
+{q:"ناتج جمع العددين الصحيحين (-8) + 13 يساوي (وحدة الأعداد الصحيحة):",o:["5","-5","21"],a:0,h:"اطرح العددين وخذ إشارة العدد الأكبر."},
+{q:"ما قيمة 50% من العدد 90 (وحدة النسب المئوية)؟",o:["45","90","30"],a:0,h:"50% تعني نصف العدد."},
+{q:"ناتج ضرب (-5) × (-3) يساوي:",o:["15","-15","-8"],a:0,h:"ضرب عددين سالبين يعطي عدداً موجباً."},
+{q:"معدل الوحدة لـ 24 درهماً مقابل 6 أقلام هو (وحدة النسب والتناسب):",o:["4 دراهم لكل قلم","6 دراهم لكل قلم","18 درهماً لكل قلم"],a:0,h:"اقسم 24 على 6."},
+{q:"القيمة المطلقة للعدد |-14| هي:",o:["14","-14","0"],a:0,h:"المسافة عن الصفر دائماً موجبة."}
+],
+"2":[
+{q:"حل المعادلة ذات الخطوتين 2x + 4 = 12 هو (وحدة المعادلات):",o:["x = 4","x = 8","x = 6"],a:0,h:"اطرح 4 أولاً ثم اقسم على 2."},
+{q:"تبسيط التعبير الجبري 4a + 2a - a هو:",o:["5a","6a","7a"],a:0,h:"اجمع المعاملات المتشابهة."},
+{q:"مفكوك التعبير 4(x + 3) باستخدام خاصية التوزيع:",o:["4x + 12","4x + 3","x + 12"],a:0,h:"اضرب 4 في x وفي 3."},
+{q:"حل المتباينة x - 4 > 6 هو:",o:["x > 10","x > 2","x < 10"],a:0,h:"أضف 4 إلى طرفي المتباينة."},
+{q:"قيمة y = 2x - 1 عندما x = 5 هي:",o:["9","11","7"],a:0,h:"عوّض (2 × 5 - 1)."}
+],
+"3":[
+{q:"مجموع قياسي الزاويتين المتتامتين يساوي (وحدة الهندسة):",o:["90°","180°","360°"],a:0,h:"تشكلان معاً زاوية قائمة."},
+{q:"مجموع قياسي الزاويتين المتكاملتين يساوي:",o:["180°","90°","270°"],a:0,h:"تشكلان زاوية مستقيمة."},
+{q:"مساحة مثلث قاعدته 8cm وارتفاعه 5cm تساوي:",o:["20 cm²","40 cm²","13 cm²"],a:0,h:"نصف القاعدة × الارتفاع."},
+{q:"الوسيط لمجموعة البيانات (12، 5، 9، 20، 7) هو (وحدة الإحصاء):",o:["9","12","7"],a:0,h:"رتب الأعداد تصاعدياً واختر العدد الأوسط."},
+{q:"احتمال ظهور عدد زوجي عند رمي مكعب أرقام منتظم من 1 إلى 6:",o:["1/2","1/6","1/3"],a:0,h:"الأعداد الزوجية 2، 4، 6 من أصل 6."}
+]
+},
+"العربية":{
+"1":[
+{q:"المفعول لأجله في جملة (أذاكرُ رغبةً في التفوق) هو (نحو الفصل الأول):",o:["رغبةً","أذاكرُ","التفوق"],a:0,h:"مصدر منصوب يبيّن سبب حدوث الفعل."},
+{q:"نوع الخبر في جملة (الطالبُ يذاكرُ دروسَه) هو خبر:",o:["جملة فعلية","مفرد","شبه جملة"],a:0,h:"بدأ بفعل مضارع."},
+{q:"الاسم الموصول المناسب للمثنى المؤنث في (نجحت الطالبتانِ ...... اجتهدتا):",o:["اللتان","اللذان","اللواتي"],a:0,h:"للمثنى المؤنث المرفوع."},
+{q:"الفعل الصحيح السالم من الأفعال التالية هو:",o:["كَتَبَ","قَالَ","سَأَلَ"],a:0,h:"سلمت حروفه الأصلية من العلة والهمزة والتضعيف."}
+],
+"2":[
+{q:"المفعول المطلق في جملة (انطلق المتسابقُ انطلاقاً سريعاً) هو (نحو الفصل الثاني):",o:["انطلاقاً","سريعاً","المتسابقُ"],a:0,h:"مصدر منصوب من لفظ الفعل."},
+{q:"الحرف الناسخ الذي يفيد الترجي من أخوات (إنَّ) هو:",o:["لعلَّ","ليتَ","كأنَّ"],a:0,h:"يُستخدم لأمر يُرجى وقوعه."},
+{q:"الأفعال الناسخة (كان وأخواتها) عند دخولها على الجملة الاسمية:",o:["ترفع المبتدأ وتنصب الخبر","تنصب المبتدأ وترفع الخبر","ترفعهما"],a:0,h:"مثل: كان الجوُّ جميلاً."},
+{q:"علامة نصب جمع المؤنث السالم هي:",o:["الكسرة نيابة عن الفتحة","الفتحة","الياء"],a:0,h:"مثل: كرّمت المدرسةُ الطالباتِ."}
+],
+"3":[
+{q:"الحال في جملة (عاد الجنودُ منتصرين) هي (نحو الفصل الثالث):",o:["منتصرين","الجنودُ","عاد"],a:0,h:"اسم نكرة منصوب يبيّن هيئة صاحبه."},
+{q:"النعت في جملة (قرأتُ كتاباً مفيداً) هو:",o:["مفيداً","كتاباً","قرأتُ"],a:0,h:"صفة تتبع المنعوت في الإعراب."},
+{q:"أداة الجزم التي تفيد النهي في (لا تُهملْ واجبكَ) هي:",o:["لا الناهية","لم","لما"],a:0,h:"تطلب الكف عن الفعل وتجزم المضارع."},
+{q:"كُتبت الهمزة على واو في كلمة (مُؤْمن) لأنها ساكنة وما قبلها:",o:["مضموم","مفتوح","مكسور"],a:0,h:"الضمة أقوى من السكون."}
+]
+},
+"الإنجليزية":{
+"1":[
+{q:"In Bridge to Success (Unit 1 - Travel): We ______ to Dubai Museum last week.",o:["went","go","going"],a:0,h:"Past Simple with 'last week'."},
+{q:"She ______ to school by bus every morning.",o:["goes","go","going"],a:0,h:"Present Simple with singular subject."},
+{q:"How ______ water do you drink every day?",o:["much","many","few"],a:0,h:"'Water' is an uncountable noun."},
+{q:"The word 'traditional' in Unit 1 means:",o:["following old customs and culture","very modern","broken"],a:0,h:"Vocabulary from UAE culture unit."}
+],
+"2":[
+{q:"In Bridge to Success (Environment Unit): Dubai is ______ than many cities.",o:["bigger","big","biggest"],a:0,h:"Comparative adjective with 'than'."},
+{q:"Students ______ follow safety rules in the science lab.",o:["must","mustn't","can't"],a:0,h:"Modal verb for obligation."},
+{q:"They were planting trees ______ it started to rain.",o:["when","while","who"],a:0,h:"Past Continuous interrupted by Past Simple."},
+{q:"The word 'recycle' means:",o:["to use materials again to protect nature","to throw waste in the sea","to cut down trees"],a:0,h:"Key vocabulary in Environment unit."}
+],
+"3":[
+{q:"In Bridge to Success (Science & Future): If you study hard, you ______ pass.",o:["will","would","did"],a:0,h:"First Conditional (If + present, will + verb)."},
+{q:"The UAE has developed solar energy ______ 2013.",o:["since","for","ago"],a:0,h:"Present Perfect with starting point in time."},
+{q:"Clean electricity is ______ by solar panels in Masdar City.",o:["produced","produce","producing"],a:0,h:"Present Passive voice."},
+{q:"An 'invention' is:",o:["a new device or machine created for the first time","an old story","a type of food"],a:0,h:"Key vocabulary in Science & Inventions unit."}
+]
+}
 };
-function sh(id){["s1","s3","s4","s5","s6"].forEach(x=>document.getElementById(x).classList.add("hide"));document.getElementById(id).classList.remove("hide")}
+function sh(id){["s1","s3","s4","s5","s6","s7","s8"].forEach(x=>document.getElementById(x).classList.add("hide"));document.getElementById(id).classList.remove("hide")}
 function say(t,sad){document.getElementById("msg").innerText=t;document.getElementById("face").innerHTML=sad?cs:hs}
-function goSub(){nm=document.getElementById("un").value.trim();tr=document.getElementById("ut").value;if(!nm||!tr)return say("أدخل اسمك واختر الفصل أولاً!");document.getElementById("tt").innerText="🧑‍🚀 البطل: "+nm+" | "+tNames[tr];sh("s3");say("أهلاً يا "+nm+"! اختر المادة الآن.")}
-function w30(s){sb=s;sh("s4");let c=30;document.getElementById("sec").innerText=c;say("انتظر قليلاً لمدة 30 ثانية فقط، أجهز أسئلة "+tNames[tr]+"...");clearInterval(tm);tm=setInterval(()=>{c--;document.getElementById("sec").innerText=c;if(c<=0){clearInterval(tm);st()}},1000)}
-function st(){ix=0;sc=0;qs=[];let b=db[sb][tr];for(let i=0;i<25;i++)qs.push(b[i%b.length]);qs.sort(()=>Math.random()-.5);sh("s5");say("بالتوفيق يا "+nm+" في أسئلة "+tNames[tr]+"!");rn()}
-function rn(){let q=qs[ix];document.getElementById("qn").innerText=sb+" ("+tNames[tr]+") | "+(ix+1)+" من 25";document.getElementById("qt").innerText=(ix+1)+". "+q.q;document.getElementById("ht").innerText="";let d=document.getElementById("op");d.innerHTML="";q.o.map((t,i)=>({t,ok:i===q.a})).sort(()=>Math.random()-.5).forEach(x=>{let b=document.createElement("button");b.className="opt";b.innerText=x.t;b.onclick=()=>{if(x.ok){sc++;say("أحسنت يا "+nm+"! 🌟")}else{say("ركّز في القادم يا "+nm)}ix++;if(ix<25)rn();else fn()};d.appendChild(b)})}
+function goSub(){nm=document.getElementById("un").value.trim();tr=document.getElementById("ut").value;if(!nm||!tr)return say("أدخل اسمك واختر الفصل أولاً!");document.getElementById("tt").innerText="🧑‍🚀 البطل: "+nm+" | "+tNames[tr];sh("s3");say("أهلاً يا "+nm+"! اختر المادة أو شاهد لوحة المتميزين.")}
+function w15(s){sb=s;sh("s4");let c=15;document.getElementById("sec").innerText=c;say("انتظر قليلاً لمدة 15 ثانية فقط، أجهز أسئلة كتاب "+sb+" ("+tNames[tr]+")...");clearInterval(tm);tm=setInterval(()=>{c--;document.getElementById("sec").innerText=c;if(c<=0){clearInterval(tm);st()}},1000)}
+function st(){ix=0;sc=0;qs=[];wrongs=[];let b=db[sb][tr];for(let i=0;i<25;i++)qs.push(b[i%b.length]);qs.sort(()=>Math.random()-.5);sh("s5");say("بالتوفيق يا "+nm+"! الأسئلة من كتاب "+sb+" ("+tNames[tr]+") 🌟");rn()}
+function rn(){let q=qs[ix];document.getElementById("qn").innerText=sb+" ("+tNames[tr]+") | "+(ix+1)+" من 25";document.getElementById("qt").innerText=(ix+1)+". "+q.q;document.getElementById("ht").innerText="";let d=document.getElementById("op");d.innerHTML="";q.o.map((t,i)=>({t,ok:i===q.a})).sort(()=>Math.random()-.5).forEach(x=>{let b=document.createElement("button");b.className="opt";b.innerText=x.t;b.onclick=()=>{if(x.ok){sc++;say("أحسنت يا "+nm+"! 🌟")}else{wrongs.push({q:q.q,you:x.t,right:q.o[q.a]});say("ركّز في القادم يا "+nm)}ix++;if(ix<25)rn();else fn()};d.appendChild(b)})}
 function hlp(){document.getElementById("ht").innerText="💡 تلميح: "+qs[ix].h}
 function cry(){say("😢 إيمي تبكي: رجاءً أكمل الاختبار!",true);setTimeout(()=>{if(confirm("إيمي تبكي: رجاءً أكمل الاختبار! هل ستكمل؟"))say("شكراً لك يا "+nm+"! ⭐",false);else sh("s3")},150)}
-function fn(){sh("s6");let p=Math.round(sc/25*100);document.getElementById("rs").innerText=p+"%";say("ممتاز يا "+nm+"! نسبتك "+p+"% 🎉",false)}
-</script>
-</body>
-</html>
+function fn(){sh("s6");lastP=Math.round(sc/25*100);if(lastP>=95){honor[sb]=honor[sb].filter(x=>x.n!==nm);honor[sb].unshift({n:nm,p:lastP});localStorage.setItem("g7_honor_v2",JSON.stringify(honor))}if(lastP<60){document.getElementById("passBox").classList.add("hide");document.getElementById("dlBtn").classList.add("hide");document.getElementById("failBox").classList.remove("hide");document.getElementById("rsFail").innerText=lastP+"%";say("نسبتك "+lastP+"% أقل من 60%! أعد الاختبار عشان تحصل على الشهادة 💪",true)}else{document.getElementById("failBox").classList.add("hide");document.getElementById("passBox").classList.remove("hide");document.getElementById("dlBtn").classList.remove("hide");document.getElementById("cTo").innerText="إلى: "+nm;document.getElementById("cSub").innerText="مادة "+sb+" ("+tNames[tr]+")";document.getElementById("rs").innerText=lastP+"%";say(lastP>=95?"مذهل يا "+nm+"! نسبتك "+lastP+"% وانحفظ اسمك في لوحة المتميزين 🏆":"ممتاز يا "+nm+"! أصدرت لك شهادة تفوق بنسبة "+lastP+"% 🎉",false)}}
+function showWrongs(){sh("s7");let l=document.getElementById("wList");l.innerHTML=wrongs.length?wrongs.map(w=><div class="card"><b>${w.q}</b><br><span style="color:#ff8787">إجابتك: ${w.you}</span><br><span style="color:#51cf66">الصحيحة: ${w.right}</span></div>).join(""):"بطل! ما عندك أي خطأ 🌟"}
+function openHonor(s){sh("s8");document.getElementById("hSub").innerText="متميزو مادة "+s+" (أكثر من 95%)";document.getElementById("hList").innerHTML=(honor[s]||[]).map((x,i)=><div class="card">👑 #${i+1} <b>${x.n}</b> — <span style="color:#ffd43b">${x.p}%</span></div>).join("");say("إذا كنت تبغى اسمك في لوحة الشرف في هذه المادة، يجب أن تنجح بنسبة 95%! 🌟😄",false)}
+function dlCert(){let c=document.getElementById("cv"),x=c.getContext("2d");x.fillStyle="#161d47";x.fillRect(0,0,700,460);x.strokeStyle="#ffd43b";x.lineWidth=10;x.strokeRect(20,20,660,420);x.fillStyle="#ffd43b";x.font="bold 34px Tahoma";x.textAlign="center";x.fillText("⭐ شهادة تفوق وإنجاز ⭐",350,95);x.fillStyle="#a29bfe";x.font="bold 24px Tahoma";x.fillText("من النجمة إيمي",350,155);x.fillStyle="#ffffff";x.font="bold 30px Tahoma";x.fillText("إلى: "+nm,350,215);x.fillStyle="#ffeaa7";x.font="22px Tahoma";x.fillText("مادة "+sb+" - "+tNames[tr],350,265);x.fillStyle="#ffd43b";x.font="bold 44px Tahoma";x.fillText("النسبة: "+lastP+"%",350,335);x.fillStyle="#c8d0f0";x.font="18px Tahoma";x.fillText("إعداد وتصميم: لجين • اختبارات هيكل الصف السابع (الإمارات)",350,400);let a=document.createElement("a");a.download="شهادة-"+nm+".png";a.href=c.toDataURL();a.click()}
+
+
